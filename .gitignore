@@ -29,5 +29,14 @@ evals/harbor/base/skills/
 .env
 .env.*
 
+# Database backups (large, contain credentials and user data)
+*.dump
+
+# Notebook caches: derived from gateway logs, so as sensitive as the source
+notebooks/cache/
+
+# Typed prompt text extracted for the word clouds: raw user content, never commit
+notebooks/.data/
+
 # MacOS
 .DS_Store
